@@ -31,6 +31,7 @@
 - Three pages: Home, Menu and Contact, with client-side routing.
 - Every component has its own folder with its own stylesheet.
 - Colours and spacing come from shared CSS variables.
+- A working order basket, shared across pages with React Context and kept in `localStorage`.
 
 ## Pages
 
@@ -39,11 +40,13 @@
 | **Home** | Hero banner, the cafe's story, and a two-column wall of reviews |
 | **Menu** | Filter buttons for Breakfast, Lunch and Drinks, with a card per dish |
 | **Contact** | Address, hours, an embedded map, and a message form |
+| **Order** | The cart &mdash; quantities, line totals, and a mock checkout |
 
 ## Built With
 
 - **React 18** with function components and hooks
 - **React Router 6** for page navigation
+- **React Context** for the order basket, saved to `localStorage`
 - **Create React App** as the build setup
 - **Plain CSS**, one stylesheet per component, with shared variables
 
@@ -56,7 +59,8 @@ cafe/
 ├── src/
 │   ├── assets/        # Images imported by components
 │   ├── components/    # Navbar, Footer, Hero, MenuCard, Testimonial, ContactForm
-│   ├── pages/         # Home, Menu, Contact
+│   ├── context/       # CartContext - the shared order state
+│   ├── pages/         # Home, Menu, Contact, Cart
 │   ├── styles/        # Shared base styles and variables
 │   ├── App.js         # Page routes
 │   └── index.jsx
@@ -81,7 +85,7 @@ Then open `http://localhost:3000`.
 
 ## Known Limitations
 
-- The **Add to Order** button is decorative; there is no cart.
+- Placing an order just shows a confirmation; nothing is sent anywhere.
 - The contact form logs to the console instead of sending anything.
 - `src/App.test.js` is the unchanged Create React App starter test, so `npm test` fails. It needs rewriting or removing.
 - The photos are large and uncompressed, so first load is slow.
