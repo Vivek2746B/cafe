@@ -65,7 +65,8 @@ export const menuItems = [
     name: 'Akuri on Sourdough',
     description: 'Parsi spiced scrambled eggs, coriander and green chilli, on toasted sourdough',
     price: 11.25,
-    image: null,
+    image:
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Egg-bhurji.jpg?width=800',
     category: 'breakfast',
     diet: 'egg',
     tags: ['Mildly spiced']
@@ -108,7 +109,8 @@ export const menuItems = [
     name: 'Paneer Tikka Panini',
     description: 'Charred paneer tikka, mint chutney and red onion, pressed in ciabatta',
     price: 12.5,
-    image: null,
+    image:
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_Paneer_Tikka.jpg?width=800',
     category: 'lunch',
     diet: 'veg',
     tags: ['Spicy']
@@ -118,7 +120,8 @@ export const menuItems = [
     name: 'Keema Pav',
     description: 'Slow-cooked spiced lamb mince with buttered pav and a fried egg',
     price: 13.25,
-    image: null,
+    image:
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Keema_Matar_%28a_dish_from_India%29.jpg?width=800',
     category: 'lunch',
     diet: 'nonveg',
     tags: ['Spicy']
@@ -196,7 +199,8 @@ export const menuItems = [
     name: 'Madras Kaapi',
     description: 'Our signature blend, brewed in a steel filter and pulled frothy with hot milk',
     price: 4.25,
-    image: null,
+    image:
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Filter_Coffee_from_Saravana_Bhavan.jpg?width=800',
     category: 'drinks',
     subcategory: 'coffee',
     diet: 'veg',
@@ -208,7 +212,8 @@ export const menuItems = [
     name: 'Masala Chai',
     description: 'Assam leaf simmered with ginger, cardamom and clove',
     price: 3.75,
-    image: null,
+    image:
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=800',
     category: 'drinks',
     subcategory: 'chai',
     diet: 'veg',
@@ -232,7 +237,8 @@ export const menuItems = [
     name: 'Gulab Jamun Cheesecake',
     description: 'Baked cheesecake over a biscuit base, soaked in rose and cardamom syrup',
     price: 7.5,
-    image: null,
+    image:
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Gulab_Jamun_1.jpg?width=800',
     category: 'desserts',
     diet: 'veg',
     tags: ['Contains dairy'],
@@ -243,7 +249,8 @@ export const menuItems = [
     name: 'Tiramisu',
     description: 'Mascarpone and savoiardi soaked in our own espresso',
     price: 7.0,
-    image: null,
+    image:
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Tiramis%C3%B9_serving_on_a_white_plate%2C_June_2008.jpg?width=800',
     category: 'desserts',
     diet: 'egg',
     tags: ['Contains dairy']
