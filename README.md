@@ -2,7 +2,7 @@
 
 <h1>Cafe Website</h1>
 
-<p>A multi-page restaurant and cafe website built with React.</p>
+<p>A multi-page cafe website, hand-built with React.</p>
 
 <p>
   <a href="https://cafe-nine-peach.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
@@ -11,38 +11,54 @@
 <p>
   <img src="https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/React%20Router-6-CA4245?style=flat-square&logo=reactrouter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Create%20React%20App-09D3AC?style=flat-square&logo=createreactapp&logoColor=black" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Deployed%20on-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
 </p>
 
 </div>
 
 ---
 
+> **Front-end demo.** This is a static website built to practise React and layout.
+> The cafe, the menu, the reviews and the contact details are all made-up sample
+> content, written by hand to show how a real cafe site would be laid out.
+> There is no backend, no database and no ordering system.
+
 ## About
 
-- A front-end website for a cafe, built as a learning project.
-- Separate pages with navigation handled by React Router.
-- Deployed live on Vercel.
+- One of my early React projects, written from scratch without a template.
+- Three pages: Home, Menu and Contact, with client-side routing.
+- Every component has its own folder with its own stylesheet.
+- Colours and spacing come from shared CSS variables.
 
-## Highlights
+## Pages
 
-- **Multi-page layout** with client-side routing.
-- **Reusable components** shared across pages.
-- **Organised styles and assets** in their own folders.
+| Page | What's on it |
+|---|---|
+| **Home** | Hero banner, the cafe's story, and a two-column wall of reviews |
+| **Menu** | Filter buttons for Breakfast, Lunch and Drinks, with a card per dish |
+| **Contact** | Address, hours, an embedded map, and a message form |
+
+## Built With
+
+- **React 18** with function components and hooks
+- **React Router 6** for page navigation
+- **Create React App** as the build setup
+- **Plain CSS**, one stylesheet per component, with shared variables
 
 ## Project Structure
 
 ```text
 cafe/
 ├── public/
+│   └── images/        # Dish and hero photos
 ├── src/
-│   ├── assets/       # Images
-│   ├── components/   # Reusable UI parts
-│   ├── pages/        # One file per page
-│   ├── styles/       # Stylesheets
-│   ├── App.js
+│   ├── assets/        # Images imported by components
+│   ├── components/    # Navbar, Footer, Hero, MenuCard, Testimonial, ContactForm
+│   ├── pages/         # Home, Menu, Contact
+│   ├── styles/        # Shared base styles and variables
+│   ├── App.js         # Page routes
 │   └── index.jsx
 └── package.json
 ```
@@ -62,7 +78,13 @@ Then open `http://localhost:3000`.
 |---|---|
 | `npm start` | Starts the dev server |
 | `npm run build` | Builds for production |
-| `npm test` | Runs the tests |
+
+## Known Limitations
+
+- The **Add to Order** button is decorative; there is no cart.
+- The contact form logs to the console instead of sending anything.
+- `src/App.test.js` is the unchanged Create React App starter test, so `npm test` fails. It needs rewriting or removing.
+- The photos are large and uncompressed, so first load is slow.
 
 ---
 
