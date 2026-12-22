@@ -38,7 +38,7 @@
 | Page | What's on it |
 |---|---|
 | **Home** | Hero banner, the cafe's story, and a two-column wall of reviews |
-| **Menu** | Filter buttons for Breakfast, Lunch and Drinks, with a card per dish |
+| **Menu** | 21 dishes across Breakfast, Lunch, Drinks and Desserts, with filters, veg/egg/non-veg markers and allergen tags |
 | **Contact** | Address, hours, an embedded map, and a message form |
 | **Order** | The cart &mdash; quantities, line totals, and a mock checkout |
 
@@ -60,6 +60,7 @@ cafe/
 │   ├── assets/        # Images imported by components
 │   ├── components/    # Navbar, Footer, Hero, MenuCard, Testimonial, ContactForm
 │   ├── context/       # CartContext - the shared order state
+│   ├── data/          # menuItems.js - the menu card, edit dishes here
 │   ├── pages/         # Home, Menu, Contact, Cart
 │   ├── styles/        # Shared base styles and variables
 │   ├── App.js         # Page routes
@@ -83,9 +84,30 @@ Then open `http://localhost:3000`.
 | `npm start` | Starts the dev server |
 | `npm run build` | Builds for production |
 
+## Adding a Dish
+
+The menu lives in `src/data/menuItems.js`. Add an object with a new unique `id`,
+a `category`, a `diet` of `veg`, `egg` or `nonveg`, and an `image` path pointing
+into `public/images`. Set `image` to `null` and the card shows a tasteful
+placeholder until a photo is added.
+
+Seven dishes are waiting on photos. Drop a JPEG into `public/images` with the
+name below and set its `image` path to match:
+
+| Dish | Expected file |
+|---|---|
+| Akuri on Sourdough | `Akuri.jpg` |
+| Paneer Tikka Panini | `Paneer-Tikka-Panini.jpg` |
+| Keema Pav | `Keema-Pav.jpg` |
+| Madras Kaapi | `Madras-Kaapi.jpg` |
+| Masala Chai | `Masala-Chai.jpg` |
+| Gulab Jamun Cheesecake | `Gulab-Jamun-Cheesecake.jpg` |
+| Tiramisu | `Tiramisu.jpg` |
+
 ## Known Limitations
 
 - Placing an order just shows a confirmation; nothing is sent anywhere.
+- Seven dishes show a placeholder instead of a photo (see above).
 - The contact form logs to the console instead of sending anything.
 - `src/App.test.js` is the unchanged Create React App starter test, so `npm test` fails. It needs rewriting or removing.
 - The photos are large and uncompressed, so first load is slow.
