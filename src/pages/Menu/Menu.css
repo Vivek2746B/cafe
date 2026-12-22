@@ -162,3 +162,99 @@
     }
 
   }
+  /* ---------- Intro, legend and notes ---------- */
+
+  .menu-page h1 {
+    color: #4a2c12;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.6rem;
+    text-align: center;
+  }
+
+  .menu-intro {
+    max-width: 620px;
+    margin: 1rem auto 0;
+    text-align: center;
+    color: #8b7b6b;
+    line-height: 1.7;
+  }
+
+  .menu-legend {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: -1.5rem;
+  }
+
+  .menu-legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.85rem;
+    color: #5c4a3a;
+  }
+
+  .menu-count {
+    text-align: center;
+    margin-top: 1.5rem;
+    color: #a2907f;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+
+  .menu-note {
+    max-width: 620px;
+    margin: 1rem auto 0;
+    text-align: center;
+    color: #a2907f;
+    font-size: 0.85rem;
+    font-style: italic;
+  }
+
+  /* ---------- Diet markers (green veg / amber egg / red non-veg) ---------- */
+
+  .diet-marker {
+    width: 14px;
+    height: 14px;
+    border-radius: 3px;
+    display: inline-block;
+    position: relative;
+    flex-shrink: 0;
+  }
+
+  .diet-marker::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .diet-veg {
+    border: 1.5px solid #3f7d3b;
+  }
+
+  .diet-veg::after {
+    background-color: #3f7d3b;
+  }
+
+  .diet-egg {
+    border: 1.5px solid #b07d2b;
+  }
+
+  .diet-egg::after {
+    background-color: #b07d2b;
+  }
+
+  .diet-nonveg {
+    border: 1.5px solid #9c3024;
+  }
+
+  .diet-nonveg::after {
+    background-color: #9c3024;
+  }
