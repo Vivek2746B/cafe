@@ -87,30 +87,34 @@ Then open `http://localhost:3000`.
 ## Adding a Dish
 
 The menu lives in `src/data/menuItems.js`. Add an object with a new unique `id`,
-a `category`, a `diet` of `veg`, `egg` or `nonveg`, and an `image` path pointing
-into `public/images`. Set `image` to `null` and the card shows a tasteful
-placeholder until a photo is added.
+a `category`, a `diet` of `veg`, `egg` or `nonveg`, and an `image`. The image can
+be a file in `public/images` (written as `/images/Name.jpg`) or a full URL. Set
+`image` to `null` and the card falls back to a styled placeholder, which is also
+what happens automatically if an image fails to load.
 
-Seven dishes are waiting on photos. Drop a JPEG into `public/images` with the
-name below and set its `image` path to match:
+## Image Credits
 
-| Dish | Expected file |
-|---|---|
-| Akuri on Sourdough | `Akuri.jpg` |
-| Paneer Tikka Panini | `Paneer-Tikka-Panini.jpg` |
-| Keema Pav | `Keema-Pav.jpg` |
-| Madras Kaapi | `Madras-Kaapi.jpg` |
-| Masala Chai | `Masala-Chai.jpg` |
-| Gulab Jamun Cheesecake | `Gulab-Jamun-Cheesecake.jpg` |
-| Tiramisu | `Tiramisu.jpg` |
+Fourteen dishes use photographs taken for this project. The remaining seven are
+freely licensed photographs from Wikimedia Commons, credited below as their
+licences require.
+
+| Dish | Photographer | Licence |
+|---|---|---|
+| Akuri on Sourdough | Essh2981 | CC BY-SA 4.0 |
+| Paneer Tikka Panini | Darshana Wadhwa | CC BY-SA 4.0 |
+| Keema Pav | Cabeza2000 | CC BY-SA 4.0 |
+| Madras Kaapi | Aashita Kawatra | CC BY-SA 4.0 |
+| Masala Chai | Miansari66 | Public domain |
+| Gulab Jamun Cheesecake | Gaurav Dhwaj Khadka | CC BY-SA 4.0 |
+| Tiramisu | Kimberly Vardeman | CC BY 2.0 |
 
 ## Known Limitations
 
 - Placing an order just shows a confirmation; nothing is sent anywhere.
-- Seven dishes show a placeholder instead of a photo (see above).
 - The contact form logs to the console instead of sending anything.
 - `src/App.test.js` is the unchanged Create React App starter test, so `npm test` fails. It needs rewriting or removing.
-- The photos are large and uncompressed, so first load is slow.
+- The photos in `public/images` are large and uncompressed, so first load is slow.
+- Seven dish photos are loaded from Wikimedia Commons rather than stored locally.
 
 ---
 
