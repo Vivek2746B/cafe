@@ -125,3 +125,32 @@
     --cream-bg: #FFF9F0;
 
   }
+  /* ---------- Cart link with item count ---------- */
+
+  .navbar-cart {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  .navbar-cart::before {
+    content: "\1F6D2";
+    font-size: 1rem;
+  }
+
+  .navbar-cart-count {
+    min-width: 22px;
+    height: 22px;
+    padding: 0 6px;
+    border-radius: 11px;
+    background-color: #6F4E37; /* Coffee brown */
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    line-height: 22px;
+    text-align: center;
+  }
+
+  .navbar-cart:hover .navbar-cart-count {
+    background-color: #C8A97E; /* Latte color */
+  }
