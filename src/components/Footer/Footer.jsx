@@ -21,7 +21,7 @@ const Footer = () => {
           <h4>Contact</h4>
           <p>Address: No. 221, Ground Floor, TBR Tower, 2nd Avenue, Y Block, Anna Nagar, Chennai – 600040</p>
           <p>Landmark: Near Aiyappan Temple</p>
-          <p>Phone: 1860 266 0010</p>
+          <p>Phone: +91 98765 43210</p>
 
 
         </div>
