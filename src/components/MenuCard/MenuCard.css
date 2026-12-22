@@ -135,3 +135,86 @@
     color: #4a2c12; /* Coffee bean brown */
     font-family: 'Playfair Display', serif;
 }
+
+
+/* ---------- Diet marker inside the dish name ---------- */
+
+.menu-card h3 {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* ---------- Allergen / serving tags ---------- */
+
+.menu-card-tags {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: -0.8rem 0 1.2rem;
+    padding: 0;
+}
+
+.menu-card-tags li {
+    background-color: #f0e6d9; /* Pale cream */
+    color: #6b4423; /* Caramel */
+    border-radius: 20px;
+    padding: 3px 10px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+}
+
+/* ---------- House favourite ribbon ---------- */
+
+.menu-card-ribbon {
+    position: absolute;
+    top: 14px;
+    left: 0;
+    z-index: 2;
+    background-color: #6f4e37; /* Coffee brown */
+    color: #fff;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    padding: 5px 12px 5px 14px;
+    border-radius: 0 20px 20px 0;
+    box-shadow: 0 2px 6px rgba(74, 44, 18, 0.2);
+}
+
+/* ---------- Placeholder shown when a dish has no photo yet ---------- */
+
+.menu-card-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    background-color: #efe6dc;
+    background-image:
+      repeating-linear-gradient(
+        45deg,
+        rgba(200, 169, 126, 0.12) 0,
+        rgba(200, 169, 126, 0.12) 10px,
+        transparent 10px,
+        transparent 20px
+      );
+    color: #a2907f;
+}
+
+.menu-card-placeholder-mark {
+    font-size: 2.2rem;
+    opacity: 0.7;
+}
+
+.menu-card-placeholder-text {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+}
